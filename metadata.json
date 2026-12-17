@@ -1,0 +1,6 @@
+{
+  "name": "PrepDocs",
+  "description": "Category-driven JSON interview question bank and offline PDF study workspace with instant search, active recall, and dark mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

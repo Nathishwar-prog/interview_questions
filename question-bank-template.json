@@ -1,0 +1,20 @@
+{
+  "HTML": [
+    {
+      "question": "What is the difference between defer and async on a script tag?",
+      "answer": "Both download the script without blocking HTML parsing. async executes immediately once downloaded (potentially out of order), while defer waits until HTML parsing finishes and executes in document order before DOMContentLoaded.",
+      "difficulty": "Intermediate",
+      "tags": ["performance", "scripts"],
+      "code": "<script defer src=\"app.js\"></script>\n<script async src=\"analytics.js\"></script>",
+      "codeLanguage": "html"
+    }
+  ],
+  "CSS": [
+    {
+      "question": "How does box-sizing: border-box change element sizing?",
+      "answer": "With border-box, an element's declared width and height include its content, padding, and border, preventing unexpected layout overflow when padding or borders are added.",
+      "difficulty": "Beginner",
+      "tags": ["layout", "box-model"]
+    }
+  ]
+}
